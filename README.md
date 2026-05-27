@@ -658,7 +658,7 @@ For a deeper look, check out our survey paper: [A Survey of LLM-based Deep Searc
 ) |	arXiv 2025	|
 | LiveSearchBench	| [LiveSearchBench: An Automatically Constructed Benchmark for Retrieval and Reasoning over Dynamic Knowledge](https://arxiv.org/abs/2511.01409) |	arXiv 2025	|
 | FACTS	| [The FACTS Leaderboard: A Comprehensive Benchmark for Large Language Model Factuality](https://arxiv.org/abs/2512.10791)	| arXiv 2025	|
-| OverSearchQA	| [Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503) |	arXiv 2025	|
+| OverSearchQA	| [Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503) |	EACL 2026	|
 | DeepHalluBench |	[Why Your Deep Research Agent Fails? On Hallucination Evaluation in Full Research Trajectory](https://arxiv.org/abs/2601.22984) | 	arXiv 2025	|
 | SAGE	| [SAGE: Benchmarking and Improving Retrieval for Deep Research Agents](https://arxiv.org/abs/2602.05975) |	arXiv 2025	|
 | MPW-Bench | [Evaluating the Search Agent in a Parallel World](https://arxiv.org/abs/2603.04751) | arXiv 2026 |
